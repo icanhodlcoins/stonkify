@@ -1,5 +1,8 @@
 # stonkify 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
-A disciplined, micro-cycle trading strategy for cryptocurrency hedge funds, it's designed as a new alternative to competing projects. High performance, and minimum risk.
+A disciplined, micro-cycle trading strategy for cryptocurrency hedge funds, it's designed as a new alternative to competing projects. High performance, and minimum risk. 
+It skips all of the technical bloatware some other hedge funds employ by running tried and tested filters in parallel with advanced algorithmic software, avoiding running the risk of LLMs hallucinating or slowing the pipeline down while the market moves. The framework scouts for market data through an API, then uses the rules to make informed decisions about whether to buy or sell, then executes the order. 
+By repeating the process multiple times a day, scalping the small, regular moves that cryptocurrencies make roughly 10 times per day by trading long and short, the compounding snowballs the seed fund to achieve next-generation growth.
 
+Basically, the system strips everything down to the core to make sure nothing is overlooked. By using mostly what we code, we can optimise and automate natively. 
