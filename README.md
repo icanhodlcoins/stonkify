@@ -7,4 +7,4 @@ It skips all of the technical bloatware some other hedge funds employ by running
 The framework scouts for market data through an API, then uses the rules to make informed decisions about whether to buy or sell, then executes the order. 
 By repeating the process multiple times a day, scalping the small, regular moves that cryptocurrencies make roughly 10 times per day by trading long and short, the compounding snowballs the seed fund to achieve next-generation growth.
 
-Basically, the system strips everything down to the core to make sure nothing is overlooked. By using mostly what we code, we can optimise and automate natively. 
+The system strips everything down to the core to make sure nothing is overlooked. By using mostly what we code, we can optimise and automate natively. 
