@@ -3,6 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Version](https://img.shields.io/badge/Version-1.0.0-blue)
 ![Status](https://img.shields.io/badge/Status-In_development-orange)
+[![Paper](https://img.shields.io/badge/Paper-PDF-24292f?style=flat&labelColor=555b61)](./)
 
 A disciplined, micro-cycle trading strategy for cryptocurrency hedge funds, it's designed as a new alternative to competing projects. High performance, and minimum risk. 
 
@@ -11,3 +12,5 @@ The framework scouts for market data through an API, then uses the rules to make
 By repeating the process multiple times a day, scalping the small, regular moves that cryptocurrencies make roughly 10 times per day by trading long and short, the compounding snowballs the seed fund to achieve next-generation growth.
 
 The system strips everything down to the core to make sure nothing is overlooked. By using mostly what we code, we can optimise and automate natively. 
+
+The testing will be split into multiple parts - 
