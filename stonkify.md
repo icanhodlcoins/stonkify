@@ -103,6 +103,7 @@ for pauses, caps. missed fills and win-rate drift → ~£650-900)
 
 ### Win-Rate Sensitivity
 
+
 | Win Rate  | Monthly Multiplier | Days to Target (80 cycles/day) |
 |-----------|--------------------|--------------------------------|
 | **65%**   | ~7.2×              | **~36 days**                   |
@@ -112,7 +113,9 @@ for pauses, caps. missed fills and win-rate drift → ~£650-900)
 | **45%**   | ~1.7×              | **~133 days**                  |
 | **37.5%** | 1.0×               | **Never**                      |
 
+
 ### 4.3  Impact on using filters
+
 
 | Filter Tier                                       | Cycles/Day Taken | Win Rate | Per-cycle EV | Monthly Multiplier | Days to 3T |
 |---------------------------------------------------|------------------|----------|--------------|--------------------|------------|
@@ -120,6 +123,7 @@ for pauses, caps. missed fills and win-rate drift → ~£650-900)
 | **Tier 1 only** (volume + time + loss pause)      | 15               | ~55%     | +0.21%       | ~2.6x              | ~76        |
 | **Tier 1 + Tier 2** (add RSI/BB confluence)       | **12**           | **~60%** | +0.27%       | ~2.6x              | ~74        |
 | **All tiers** (volatility regime, news avoidance) | 8                | 65%      | +0.33%       | ~2.2x              | ~90        |
+
 
 This edge-generation setup - combining volume-threshold gating, technical-confluence filtering, and regime-adaptation - might be a way through which independent traders can compete with institutional-grade models.
 
