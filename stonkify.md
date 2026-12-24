@@ -1,6 +1,7 @@
 # Using Microcycling in Tandem with Crypto Hedge Funds to Achieve Next-Generation Growth
 
 icanhodlcoins
+
 icanhodlcoins@proton.me
 
 ## Table of Contents
@@ -73,3 +74,48 @@ machines capable of growth legacy systems can't keep up with.
 | Win % per cycle     | **+0.80%**         | Capital × 1.003 on winning cycle.                |
 | Loss % per cycle    | **‑0.40%**         | Capital × 0.998 on losing cycle (fees included). |
 | Trading days / year | **365** (weekdays) | Realistic active‑trading schedule.               |
+
+### 4.2  Cycle Growth
+
+```
+Expected per-cycle multiplier = p x (1 + win% - fee) + (1-p) x (1 - loss% - fee)
+                              = 0.60 x 1.0075 + 0.40 x 0.9955
+                              = 0.6045 + 0.3982
+                              = 1.0027
+```
+→ ~0.27% expected growth per cycle.
+
+### 4.2.1  Daily Growth
+
+```
+Daily multiplier = 1.0027^20 ≈ 1.055
+```
+→ ~10.5% capital growth per day (compounded)
+
+### 4.2.2  Time to Target
+
+```
+Monthly multiplier (600 cycles) = 1.0027^600 ≈ 5.0x
+```
+→ £260 → ~£1,300 (ceiling case; realistic band applies a 30-40% haircut
+for pauses, caps. missed fills and win-rate drift → ~£650-900)
+→ 57 - 78 days to reach target (realistically)
+
+### Win-Rate Sensitivity
+
+┌──────────┬─────────────────┬───────────────────┬──────────────┬──────────┐
+│ Win rate │ Per-cycle EV    │ Sustained monthly │ Months to 3T │ ≈ Days   │
+│          │                 │ multiplier        │              │ to 3T    │
+├──────────┼─────────────────┼───────────────────┼──────────────┼──────────┤
+│ 65%      │ +0.33%          │ ~7.2×             │ ~1.2         │ ~36      │
+├──────────┼─────────────────┼───────────────────┼──────────────┼──────────┤
+│ 60%      │ +0.27%          │ ~5.0×             │ ~1.5         │ ~45      │
+├──────────┼─────────────────┼───────────────────┼──────────────┼──────────┤
+│ 55%      │ +0.21%          │ ~3.5×             │ ~1.9         │ ~57      │
+├──────────┼─────────────────┼───────────────────┼──────────────┼──────────┤
+│ 50%      │ +0.15%          │ ~2.5×             │ ~2.7         │ ~80      │
+├──────────┼─────────────────┼───────────────────┼──────────────┼──────────┤
+│ 45%      │ +0.09%          │ ~1.7×             │ ~4.4         │ ~133     │
+├──────────┼─────────────────┼───────────────────┼──────────────┼──────────┤
+│ 37.5%    │ 0% (break-even) │ 1.0×              │ never        │ never    │
+└──────────┴─────────────────┴───────────────────┴──────────────┴──────────┘
