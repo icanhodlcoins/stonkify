@@ -13,4 +13,4 @@ By repeating the process multiple times a day, scalping the small, regular moves
 
 The system strips everything down to the core to make sure nothing is overlooked. By using mostly what we code, we can optimise and automate natively. 
 
-The testing will be split into multiple parts - 
+The testing will be split into multiple parts - the paper-trading part, where we test the concept with the real market, but the capital is just Monopoly money - this is where we release stonkify to the public. Nothing to lose. Then we optimise, and rethink, or deploy with real capital.
